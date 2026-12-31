@@ -1,0 +1,680 @@
+
+newmtl buisson___buisson_branche_texture
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_d feuilles_chevrefeuille.png
+map_Kd feuilles_chevrefeuille.png
+
+newmtl mur_vegetal_off___phong150
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 18
+illum 2
+map_d Tex_plante_montante.png
+map_Kd Tex_plante_montante.png
+
+newmtl mur_vegetal_off___phong151
+Kd 0.800000011920929 0.800000011920929 0.800000011920929
+Ks 0 0 0
+d 1
+Ns 18
+illum 2
+map_d feuille_chlorophytum_tex.png
+map_Kd feuille_chlorophytum_tex.png
+
+newmtl mur_vegetal_off___phong31
+Kd 0.800000011920929 0.800000011920929 0.800000011920929
+Ks 0 0 0
+d 1
+Ns 18
+illum 2
+map_d feuille_fougere_tex.png
+map_Kd feuille_fougere_tex.png
+
+newmtl texture_eau_piscine
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_d texture_eau_piscine.png
+map_Kd texture_eau_piscine.png
+
+newmtl spa_octogonal___spa_octogonal:spa_octogonal_jets
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_d pois_jet.png
+map_Kd pois_jet.png
+
+newmtl plante_interieur_off___phong80
+Kd 0.800000011920929 0.800000011920929 0.800000011920929
+Ks 0 0 0
+d 1
+illum 1
+map_d palmier_tex_001.png
+map_Kd palmier_tex_001.png
+
+newmtl beige_006_Wall_Entity_Material
+Kd 0.9098039269447327 0.9098039269447327 0.8784313797950745
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+
+newmtl noir_001_Wall_Entity_Material
+Kd 0 0 0
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+
+newmtl enduit_004_Wall_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd enduit_004.jpg
+
+newmtl roche_004_ovcol1c1c1ccolpic12contpic07_Wall_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd roche_004.jpg
+
+newmtl carrelage_054_ovcol737373colpic12contpic11_Wall_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd carrelage_054.jpg
+
+newmtl enduit_004_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd enduit_004.jpg
+
+newmtl roche_004_ovcol1c1c1ccolpic12contpic07_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd roche_004.jpg
+
+newmtl paves_ext_001_ovcol1c1c1ccolpic12contpic07_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd paves_ext_001.jpg
+
+newmtl noir_001_Room_Entity_Material
+Kd 0 0 0
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+
+newmtl blanc_001_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+
+newmtl parquet_002_ovcol737373colpic12contpic11_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd parquet_002.jpg
+
+newmtl carrelage_054_ovcol737373colpic12contpic11_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd carrelage_054.jpg
+
+newmtl bitume_001_ovcol303030colpic12contpic08_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd bitume_001.jpg
+
+newmtl paves_ext_002_ovcol737373colpic12contpic11_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd paves_ext_002.jpg
+
+newmtl tex_terreau_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd tex_terreau.jpg
+
+newmtl gazon_007_Room_Entity_Material
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd gazon_007.jpg
+
+newmtl parquet_002_ovcol737373colpic12contpic11
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd parquet_002.jpg
+
+newmtl cypres___mat_cypres_feuille
+Kd 1 1 1
+Ks 0.01290000043809414 0.01290000043809414 0.01290000043809414
+d 1
+illum 1
+map_Kd thuya.jpg
+
+newmtl cypres___mat_cypres_tronc
+Kd 1 1 1
+Ks 0.0551999993622303 0.0551999993622303 0.0551999993622303
+d 1
+illum 1
+map_Kd ecorce_chene.jpg
+
+newmtl roche_004_ovcol1c1c1ccolpic12contpic07
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd roche_004.jpg
+
+newmtl buisson___buisson_texture
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd buisson.jpg
+
+newmtl tex_terreau
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd tex_terreau.jpg
+
+newmtl cuir_002_ovcol737373colpic12contpic11
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd cuir_002.jpg
+
+newmtl pack_005_bureau_002_bureau___nopaint_texte
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd tex_page.jpg
+
+newmtl stone_ovcole6e6e6colpic12contpic04
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd stone.jpg
+
+newmtl cuisine_plaque_cuisson_001____cuisine_plaque_cuisson_001_cuisine_plaque_cuisson_001_cuisine_plaque_cuisson_001metal
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.699999988079071
+illum 2
+map_Kd metal_004.jpg
+
+newmtl hotte_003___mat_hote
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd hotte_001.jpg
+
+newmtl cuisine_meuble_bas_001___mat_porte
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd tex_microonde.jpg
+
+newmtl scan_meuble_003_bois003___bois_blanc2
+Kd 1 1 1
+Ks 0.02000460028648376 0.02000460028648376 0.02000460028648376
+d 1
+Ns 1
+illum 2
+map_Kd tex_bois_scan_blanc_002.jpg
+
+newmtl bibliotheque_003___bibliotheque_003:paper_livre2
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd tex_livre2.jpg
+
+newmtl papier_peint_089
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd papier_peint_089.jpg
+
+newmtl mirror.nocompress
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd mirror.nocompress.png
+
+newmtl meuble_tv_001___telecommande
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd tex_telecommandes.jpg
+
+newmtl cadres_photos____cadres_photoscadres_photos_photos_001
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd photos_001.jpg
+
+newmtl cadres_photos____cadres_photoscadres_photos_photos_002
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd photos_002.jpg
+
+newmtl moquette_013_ovcol868686colpic12contpic00
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+map_Kd moquette_013.jpg
+
+newmtl plante_interieur_off___bis_palmier_tronc2
+Kd 0.800000011920929 0.800000011920929 0.800000011920929
+Ks 0 0 0
+d 1
+illum 1
+map_Kd tronc_palmier.jpg
+
+newmtl prise___material__49
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd prise_details.jpg
+
+newmtl prise_01____prise_prise_prisematerial__126
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+map_Kd Prise.jpg
+
+newmtl noir_001
+Kd 0 0 0
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+
+newmtl blanc_001
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+
+newmtl fenetre_032______phong1sg6
+Kd 0.9960780143737793 0.9960780143737793 0.9960780143737793
+Ks 0 0 0
+d 0.3019610047340393
+illum 1
+
+newmtl gris_002
+Kd 0.4235294163227081 0.4235294163227081 0.4235294163227081
+Ks 0 0 0
+d 1
+Ns 0.2000000029802322
+illum 2
+
+newmtl fenetre_029______phong1sg6
+Kd 0.9960780143737793 0.9960780143737793 0.9960780143737793
+Ks 0 0 0
+d 0.3019610047340393
+illum 1
+
+newmtl porte_030___mat_vitresg
+Kd 0.9960780143737793 0.9960780143737793 0.9960780143737793
+Ks 0.5 0.5 0.5
+d 0.3019610047340393
+Ns 1.482202053070068
+illum 2
+
+newmtl fenetre_035______phong1sg6
+Kd 0.9960780143737793 0.9960780143737793 0.9960780143737793
+Ks 0 0 0
+d 0.3019610047340393
+illum 1
+
+newmtl douche_italienne_001____douche_italienne_001douche_italienne_001_blinn1sg
+Kd 1 1 1
+Ks 0.5 0.5 0.5
+d 1
+illum 1
+
+newmtl douche_italienne_001____douche_italienne_001douche_italienne_001_blinn3sg
+Kd 0.4235289990901947 0.4235289990901947 0.4235289990901947
+Ks 0.75 0.75 0.75
+d 1
+Ns 0.5
+illum 2
+
+newmtl wc_004___wc_004_blinn1sg
+Kd 1 1 1
+Ks 0 0 0
+d 1
+Ns 0.2899999916553497
+illum 2
+
+newmtl pack_002_sdb_deroule_papier___01___defaulte
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl pack_002_sdb_deroule_papier___01___defaultz
+Kd 0.4235289990901947 0.4235289990901947 0.4235289990901947
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl lavabo_006___mat_blanc1sg
+Kd 0.949999988079071 0.949999988079071 0.949999988079071
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl lavabo_006___mat_blanc2sg
+Kd 0.949999988079071 0.949999988079071 0.949999988079071
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl lavabo_006___mat_blanc3sg
+Kd 0.949999988079071 0.949999988079071 0.949999988079071
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl porte_serviette_005___metal
+Kd 1 1 1
+Ks 0.4860000014305115 0.4860000014305115 0.4860000014305115
+d 1
+Ns 0.699999988079071
+illum 2
+
+newmtl table_001____table_001table
+Kd 1 1 1
+Ks 0 0 0
+d 0.3490200042724609
+illum 1
+
+newmtl tulip_chair______default
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl lit_japonnais___boisnoirverni
+Kd 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl pack_005_bureau_002_fauteuil___roues
+Kd 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl bidet_001___email_bidet
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl lc2_sofa____lc2_petit_modele_threeseat_armchairmaterial__13
+Kd 0.2470590025186539 0.2470590025186539 0.2470590025186539
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl cuisine_meuble_bas_003____cuisine_meuble_bas_003_cuisine_meuble_bas_003_cuisine_meuble_bas_003verni
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl cuisine_plaque_cuisson_001____cuisine_plaque_cuisson_001_cuisine_plaque_cuisson_001_cuisine_plaque_cuisson_001verni
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl cuisine_evier_001___mat_verni
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl cuisine_meuble_haut_002____cuisine_meuble_haut_002_cuisine_meuble_haut_002_cuisine_meuble_haut_002verni
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl cuisine_meuble_bas_001___mat_verni
+Kd 1 1 1
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl cuisine_meuble_bas_001___mat_microonde
+Kd 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl cuisine_meuble_bas_001___mat_pied
+Kd 0.800000011920929 0.7960780262947083 0.7764710187911987
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl cuisine_meuble_bas_001___mat_poignet
+Kd 0 0 0
+Ks 1 1 1
+d 1
+illum 1
+
+newmtl refrigerateur_005___refrigerateur_005:refrigerateur
+Kd 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl console_003___mat_blanc1sg
+Kd 0.949999988079071 0.949999988079071 0.949999988079071
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl console_003___mat_blanc2sg
+Kd 0.949999988079071 0.949999988079071 0.949999988079071
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl console_003___mat_blanc3sg
+Kd 0.949999988079071 0.949999988079071 0.949999988079071
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl table_chevet_005___mat_blanc1sg
+Kd 0.949999988079071 0.949999988079071 0.949999988079071
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl table_chevet_005___mat_blanc2sg
+Kd 0.949999988079071 0.949999988079071 0.949999988079071
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl table_chevet_005___mat_blanc3sg
+Kd 0.949999988079071 0.949999988079071 0.949999988079071
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl fake_mat_255_255_255_32
+Kd 1.000000 1.000000 1.000000
+Ks 0 0 0
+d 0.125490
+illum 1
+
+newmtl fake_mat_0_0_0_255
+Kd 0.000000 0.000000 0.000000
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_7_7_7_255
+Kd 0.027451 0.027451 0.027451
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_12_10_12_255
+Kd 0.047059 0.039216 0.047059
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_63_126_19_255
+Kd 0.247059 0.494118 0.074510
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_33_35_40_255
+Kd 0.129412 0.137255 0.156863
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_51_51_51_255
+Kd 0.200000 0.200000 0.200000
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_63_63_63_255
+Kd 0.247059 0.247059 0.247059
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_107_107_107_255
+Kd 0.419608 0.419608 0.419608
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_159_159_159_255
+Kd 0.623529 0.623529 0.623529
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_200_212_221_255
+Kd 0.784314 0.831373 0.866667
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_227_227_227_255
+Kd 0.890196 0.890196 0.890196
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_232_232_232_255
+Kd 0.909804 0.909804 0.909804
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_235_242_235_255
+Kd 0.921569 0.949020 0.921569
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_242_242_242_255
+Kd 0.949020 0.949020 0.949020
+Ks 0 0 0
+d 1.000000
+illum 1
+
+newmtl fake_mat_251_252_254_255
+Kd 0.984314 0.988235 0.996078
+Ks 0 0 0
+d 1.000000
+illum 1

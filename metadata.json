@@ -1,0 +1,6 @@
+{
+  "name": "Rumah Kita",
+  "description": "Game 3D multiplayer rumah modern untuk berdua secara real-time dengan kode kamar, animasi VRM, shaders yang dioptimalkan, dan manajemen memori otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
